@@ -1,5 +1,5 @@
 {
-  "_comment": "Executive board, 2026–27 (per the chapter's 'Meet the 2026–2027 SEP Executive Board' Instagram carousel, Aug 2026). Update roles/names each election; headshots/LinkedIn are shared with roster.json. See MAINTENANCE.md.",
+  "_comment": "Executive board, 2026–27 (per the chapter's 'Meet the 2026–2027 SEP Executive Board' Instagram carousel, Aug 2026). Dec 2026: Piya Scielzo, Ashley Weil and Adele Kattenfeld replaced Burke Powers, Jada Simpson and Madison Watts. Update roles/names each election; headshots/LinkedIn are shared with roster.json. See MAINTENANCE.md.",
   "year": "2026–27",
   "members": [
     {
@@ -33,9 +33,9 @@
       "role": "Co-VP of Recruitment"
     },
     {
-      "name": "Burke Powers",
-      "linkedin": "https://www.linkedin.com/in/william-burke-powers/",
-      "headshot": "/headshots/burke-powers.webp",
+      "name": "Piya Scielzo",
+      "linkedin": "https://www.linkedin.com/in/piya-scielzo-5088a1242/",
+      "headshot": "/headshots/piya-scielzo-2.webp",
       "role": "Co-VP of Recruitment"
     },
     {
@@ -69,15 +69,15 @@
       "role": "Co-VP of Brotherhood"
     },
     {
-      "name": "Madison Watts",
-      "linkedin": "https://www.linkedin.com/in/madisoncwatts/",
-      "headshot": "/headshots/madison-watts.webp",
+      "name": "Adele Kattenfeld",
+      "linkedin": "https://www.linkedin.com/in/adelekattenfeld/",
+      "headshot": "/headshots/adele-kattenfeld.webp",
       "role": "Co-VP of Partnerships & Professional Development"
     },
     {
-      "name": "Jada Simpson",
-      "linkedin": "https://www.linkedin.com/in/jada-simpson-a65081382/",
-      "headshot": "/headshots/jada-simpson.webp",
+      "name": "Ashley Weil",
+      "linkedin": "https://www.linkedin.com/in/ashleyweil/",
+      "headshot": "/headshots/ashley-weil.webp",
       "role": "Co-VP of Partnerships & Professional Development"
     },
     {
